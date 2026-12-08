@@ -1,10 +1,10 @@
 import { createInertiaApp } from '@inertiajs/vue3';
 import { vGlassLight, vReveal } from '@/directives/motion';
 
-const appName = import.meta.env.VITE_APP_NAME || 'Laravel';
+const appName = 'Vintus';
 
 void createInertiaApp({
-    title: (title) => (title ? `${title} - ${appName}` : appName),
+    title: (title) => (title ? `${appName} | ${title}` : appName),
     withApp: (app) => {
         app.directive('reveal', vReveal);
         app.directive('glass-light', vGlassLight);

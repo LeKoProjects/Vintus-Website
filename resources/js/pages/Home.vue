@@ -12,7 +12,9 @@ import TestimonialSection from '@/components/landing/TestimonialSection.vue';
 </script>
 
 <template>
-    <Head title="Sistemas que funcionam juntos" />
+    <Head
+        title="Chat com chatbot, ponto digital e agendamento para empresas em Salvador"
+    />
     <div class="min-h-screen bg-black p-0 text-neutral-100 sm:p-5">
         <div
             class="relative min-h-screen border-white/5 bg-[#050505] sm:rounded-xl sm:border"
