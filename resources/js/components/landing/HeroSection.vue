@@ -1,4 +1,11 @@
 <script setup lang="ts">
+import { ref } from 'vue';
+import { whatsappLink } from '@/lib/whatsapp';
+
+const contato = ref('');
+const agendar = () => {
+    window.open(whatsappLink(contato.value), '_blank', 'noopener');
+};
 const points = [
     { x: 60, y: 56, label: 'Antes · 3h40' },
     { x: 160, y: 96, label: 'Vintus Chat' },
@@ -41,11 +48,13 @@ const delay = (i: number) => `${0.5 + i * 0.35}s`;
                 v-reveal="280"
                 v-glass-light
                 class="glass mt-9 flex w-full max-w-[420px] items-center rounded-full py-1.5 pr-1.5 pl-5"
-                @submit.prevent
+                @submit.prevent="agendar"
             >
                 <input
+                    v-model="contato"
                     type="text"
                     placeholder="E-mail ou empresa"
+                    aria-label="E-mail ou empresa"
                     class="flex-1 bg-transparent text-sm text-white outline-none placeholder:text-neutral-500"
                 />
                 <button

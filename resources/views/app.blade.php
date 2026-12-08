@@ -23,6 +23,7 @@
                 'url' => $siteUrl.'/',
                 'image' => $ogImage,
                 'email' => 'contato@vintus.com.br',
+                'telephone' => '+55 75 98835-1050',
                 'description' => $seoDescription,
                 'address' => [
                     '@type' => 'PostalAddress',

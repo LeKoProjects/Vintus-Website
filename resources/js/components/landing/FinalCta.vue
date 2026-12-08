@@ -1,3 +1,7 @@
+<script setup lang="ts">
+import { whatsappLink } from '@/lib/whatsapp';
+</script>
+
 <template>
     <section id="contato" class="scroll-mt-28 pb-28">
         <div
@@ -20,7 +24,9 @@
                 </p>
                 <div class="flex flex-wrap gap-2.5">
                     <a
-                        href="mailto:contato@vintus.com.br"
+                        :href="whatsappLink()"
+                        target="_blank"
+                        rel="noopener"
                         class="rounded-full bg-white px-5 py-2.5 text-[13.5px] font-medium text-black transition hover:scale-[1.03] active:scale-[0.98]"
                         >Agendar conversa</a
                     >
