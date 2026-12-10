@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { Link } from '@inertiajs/vue3';
 import { computed, ref, watch } from 'vue';
 import { products } from '@/data/products';
 
@@ -61,7 +62,9 @@ const onLeave = () => {
                         @click="activeSlug = p.slug"
                     >
                         <span class="font-mono text-sm">{{ pad(i) }}</span>
-                        <span class="text-[17px] font-medium">{{ p.name }}</span>
+                        <span class="text-[17px] font-medium">{{
+                            p.name
+                        }}</span>
                         <span
                             class="col-start-2 grid text-sm leading-relaxed text-neutral-400 transition-all duration-500"
                             :class="
@@ -88,9 +91,7 @@ const onLeave = () => {
                     @pointermove="onMove"
                     @pointerleave="onLeave"
                 >
-                    <div
-                        class="flex items-center gap-2 px-3 pt-1.5 pb-3"
-                    >
+                    <div class="flex items-center gap-2 px-3 pt-1.5 pb-3">
                         <i class="size-2.5 rounded-full bg-white/15" />
                         <i class="size-2.5 rounded-full bg-white/15" />
                         <i class="size-2.5 rounded-full bg-white/15" />
@@ -124,7 +125,9 @@ const onLeave = () => {
                                     <div
                                         class="mt-1 font-mono text-xs text-neutral-600"
                                     >
-                                        public/images/projetos/{{ active.slug }}/
+                                        public/images/projetos/{{
+                                            active.slug
+                                        }}/
                                     </div>
                                 </div>
                             </div>
@@ -162,6 +165,11 @@ const onLeave = () => {
                         >
                     </TransitionGroup>
                 </div>
+                <Link
+                    :href="`/solucoes/${active.slug}`"
+                    class="mt-6 inline-block text-[13.5px] text-neutral-300 underline-offset-4 hover:text-white hover:underline"
+                    >Saiba mais sobre {{ active.name }} →</Link
+                >
             </div>
         </div>
     </section>

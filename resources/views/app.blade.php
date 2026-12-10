@@ -1,58 +1,11 @@
 @php
-    $siteUrl = 'https://vintus.com.br';
-    $seoTitle = 'Vintus | Chat com chatbot, ponto digital e agendamento para empresas em Salvador';
-    $seoDescription = 'A Vintus implanta sistemas para empresas: chat no site com chatbot, ponto digital, agendamento online, helpdesk e cobranças num lugar só. Atendimento em Salvador, BA e todo o Brasil.';
+    $seo ??= \App\Support\Seo::page('home');
+    $siteUrl = \App\Support\Seo::SITE_URL;
+    $seoTitle = $seo['title'];
+    $seoDescription = $seo['description'];
+    $canonical = $seo['canonical'];
     $ogImage = $siteUrl.'/og-image.png';
-    $products = ['Vintus Chat', 'Ponto digital', 'Agendamento', 'Pagamentos', 'Helpdesk', 'Backup'];
-    $schema = [
-        '@context' => 'https://schema.org',
-        '@graph' => [
-            [
-                '@type' => 'Organization',
-                '@id' => $siteUrl.'/#organization',
-                'name' => 'Vintus',
-                'url' => $siteUrl.'/',
-                'logo' => $siteUrl.'/apple-touch-icon.png',
-                'email' => 'contato@vintus.com.br',
-                'slogan' => 'Tecnologia que evolui',
-            ],
-            [
-                '@type' => 'LocalBusiness',
-                '@id' => $siteUrl.'/#business',
-                'name' => 'Vintus',
-                'url' => $siteUrl.'/',
-                'image' => $ogImage,
-                'email' => 'contato@vintus.com.br',
-                'telephone' => '+55 75 98835-1050',
-                'description' => $seoDescription,
-                'address' => [
-                    '@type' => 'PostalAddress',
-                    'addressLocality' => 'Salvador',
-                    'addressRegion' => 'BA',
-                    'addressCountry' => 'BR',
-                ],
-                'areaServed' => ['Salvador', 'Bahia', 'Brasil'],
-                'parentOrganization' => ['@id' => $siteUrl.'/#organization'],
-            ],
-            [
-                '@type' => 'WebSite',
-                '@id' => $siteUrl.'/#website',
-                'url' => $siteUrl.'/',
-                'name' => 'Vintus',
-                'inLanguage' => 'pt-BR',
-                'publisher' => ['@id' => $siteUrl.'/#organization'],
-            ],
-            [
-                '@type' => 'ItemList',
-                'name' => 'Sistemas da Vintus',
-                'itemListElement' => array_map(fn ($name, $i) => [
-                    '@type' => 'ListItem',
-                    'position' => $i + 1,
-                    'item' => ['@type' => 'SoftwareApplication', 'name' => $name, 'applicationCategory' => 'BusinessApplication', 'operatingSystem' => 'Web'],
-                ], $products, array_keys($products)),
-            ],
-        ],
-    ];
+    $schema = ['@context' => 'https://schema.org', '@graph' => $seo['schema']];
 @endphp
 <!DOCTYPE html>
 <html lang="pt-BR" @class(['dark' => ($appearance ?? 'system') == 'dark'])>
@@ -62,13 +15,13 @@
 
         <meta name="description" content="{{ $seoDescription }}">
         <meta name="robots" content="index, follow, max-image-preview:large">
-        <link rel="canonical" href="{{ $siteUrl }}/">
+        <link rel="canonical" href="{{ $canonical }}">
         <meta name="theme-color" content="#050505">
 
         <meta property="og:type" content="website">
         <meta property="og:locale" content="pt_BR">
         <meta property="og:site_name" content="Vintus">
-        <meta property="og:url" content="{{ $siteUrl }}/">
+        <meta property="og:url" content="{{ $canonical }}">
         <meta property="og:title" content="{{ $seoTitle }}">
         <meta property="og:description" content="{{ $seoDescription }}">
         <meta property="og:image" content="{{ $ogImage }}">
