@@ -35,12 +35,18 @@ const delay = (i: number) => `${0.5 + i * 0.35}s`;
             >
                 Os sistemas da sua empresa, funcionando juntos.
             </h1>
-            <p v-reveal="120" class="mt-6 text-base leading-relaxed text-neutral-400">
+            <p
+                v-reveal="120"
+                class="mt-6 text-base leading-relaxed text-neutral-400"
+            >
                 Chat com chatbot, ponto, agendamento e pagamentos num lugar só.
                 A gente implanta com o seu time, conecta o que você já usa e
                 acompanha os números.
             </p>
-            <p v-reveal="200" class="mt-4 text-base leading-relaxed text-neutral-400">
+            <p
+                v-reveal="200"
+                class="mt-4 text-base leading-relaxed text-neutral-400"
+            >
                 Se em 30 dias não reduzir seu tempo de atendimento, você não
                 paga.
             </p>
@@ -84,7 +90,10 @@ const delay = (i: number) => `${0.5 + i * 0.35}s`;
                         </div>
                     </div>
                 </div>
-                <svg viewBox="0 0 640 400" class="h-auto w-full overflow-visible">
+                <svg
+                    viewBox="0 0 640 400"
+                    class="h-auto w-full overflow-visible"
+                >
                     <g stroke="rgb(255 255 255 / 0.07)">
                         <line
                             v-for="(_, i) in yLabels"
@@ -95,21 +104,27 @@ const delay = (i: number) => `${0.5 + i * 0.35}s`;
                             :y2="40 + i * 80"
                         />
                     </g>
-                    <g fill="#666" font-size="10" font-family="ui-monospace,monospace">
+                    <g
+                        fill="#666"
+                        font-size="10"
+                        font-family="ui-monospace,monospace"
+                    >
                         <text
                             v-for="(l, i) in yLabels"
                             :key="l"
                             x="0"
                             :y="44 + i * 80"
-                            >{{ l }}</text
                         >
+                            {{ l }}
+                        </text>
                         <text
                             v-for="(l, i) in xLabels"
                             :key="l"
                             :x="60 + i * 110"
                             y="385"
-                            >{{ l }}</text
                         >
+                            {{ l }}
+                        </text>
                     </g>
                     <g stroke="rgb(255 255 255 / 0.15)" stroke-dasharray="2 3">
                         <line
@@ -149,13 +164,22 @@ const delay = (i: number) => `${0.5 + i * 0.35}s`;
                             fill="#eee"
                             :x="i === 4 ? p.x - 40 : p.x + 12"
                             :y="i === 4 ? p.y - 12 : p.y - 4"
-                            >{{ p.label }}</text
                         >
+                            {{ p.label }}
+                        </text>
                     </g>
                     <g class="chart-pop" style="--d: 2.3s">
-                        <circle cx="620" cy="327" r="10" fill="#0066FF" opacity="0.25" />
+                        <circle
+                            cx="620"
+                            cy="327"
+                            r="10"
+                            fill="#0066FF"
+                            opacity="0.25"
+                        />
                         <circle cx="620" cy="327" r="4.5" fill="#0066FF" />
-                        <text x="572" y="350" font-size="12" fill="#5b9bff">14 min</text>
+                        <text x="572" y="350" font-size="12" fill="#5b9bff">
+                            14 min
+                        </text>
                     </g>
                     <g font-size="11" fill="#6b6b6b">
                         <text
@@ -165,8 +189,9 @@ const delay = (i: number) => `${0.5 + i * 0.35}s`;
                             :style="{ '--d': delay(i + 1.5) }"
                             :x="n.x"
                             :y="n.y"
-                            >{{ n.text }}</text
                         >
+                            {{ n.text }}
+                        </text>
                     </g>
                 </svg>
             </div>
@@ -174,16 +199,21 @@ const delay = (i: number) => `${0.5 + i * 0.35}s`;
             <div
                 class="glass float absolute -bottom-6 left-4 rounded-2xl px-4 py-3 sm:-left-8"
             >
-                <div class="text-[11px] text-neutral-400">Tempo de resposta</div>
+                <div class="text-[11px] text-neutral-400">
+                    Tempo de resposta
+                </div>
                 <div class="text-xl font-medium tracking-tight">
-                    −71% <span class="text-sm text-[#5b9bff]">em 12 semanas</span>
+                    −71%
+                    <span class="text-sm text-[#5b9bff]">em 12 semanas</span>
                 </div>
             </div>
             <div
                 class="glass float absolute -top-5 right-6 hidden items-center gap-2 rounded-full px-3.5 py-2 text-xs sm:flex"
                 style="animation-delay: -3s"
             >
-                <span class="size-2 rounded-full bg-emerald-400 shadow-[0_0_10px] shadow-emerald-400" />
+                <span
+                    class="size-2 rounded-full bg-emerald-400 shadow-[0_0_10px] shadow-emerald-400"
+                />
                 Chat online · 3 na fila
             </div>
         </div>

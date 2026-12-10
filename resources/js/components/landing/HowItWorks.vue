@@ -34,7 +34,9 @@ const steps = [
                 v-glass-light
                 class="glass rounded-3xl p-7"
             >
-                <span class="font-mono text-xs text-neutral-500">{{ s.n }}</span>
+                <span class="font-mono text-xs text-neutral-500">{{
+                    s.n
+                }}</span>
                 <h3 class="mt-3.5 mb-2.5 text-xl font-medium tracking-tight">
                     {{ s.title }}
                 </h3>

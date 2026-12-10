@@ -27,7 +27,10 @@ export const products: Product[] = [
         ],
         images: [
             { src: '/images/projetos/chat/inbox.webp', label: 'Atendimento' },
-            { src: '/images/projetos/chat/widget.webp', label: 'Widget no site' },
+            {
+                src: '/images/projetos/chat/widget.webp',
+                label: 'Widget no site',
+            },
             { src: '/images/projetos/chat/chatbot.webp', label: 'Chatbot' },
             { src: '/images/projetos/chat/dashboard.webp', label: 'Dashboard' },
             {
@@ -52,12 +55,27 @@ export const products: Product[] = [
             'Arquivos fiscais',
         ],
         images: [
-            { src: '/images/projetos/ponto/dashboard.webp', label: 'Quem está trabalhando' },
-            { src: '/images/projetos/ponto/app.webp', label: 'App do colaborador' },
-            { src: '/images/projetos/ponto/espelho.webp', label: 'Espelho de ponto' },
+            {
+                src: '/images/projetos/ponto/dashboard.webp',
+                label: 'Quem está trabalhando',
+            },
+            {
+                src: '/images/projetos/ponto/app.webp',
+                label: 'App do colaborador',
+            },
+            {
+                src: '/images/projetos/ponto/espelho.webp',
+                label: 'Espelho de ponto',
+            },
             { src: '/images/projetos/ponto/ajustes.webp', label: 'Ajustes' },
-            { src: '/images/projetos/ponto/fiscal.webp', label: 'Arquivos fiscais' },
-            { src: '/images/projetos/ponto/config.webp', label: 'Configurações' },
+            {
+                src: '/images/projetos/ponto/fiscal.webp',
+                label: 'Arquivos fiscais',
+            },
+            {
+                src: '/images/projetos/ponto/config.webp',
+                label: 'Configurações',
+            },
         ],
     },
     {
@@ -65,9 +83,16 @@ export const products: Product[] = [
         name: 'Agendamento',
         description:
             'Agenda online com confirmação automática, lembretes e relatório financeiro por profissional.',
-        highlights: ['Agenda por profissional', 'Lembretes', 'Relatório financeiro'],
+        highlights: [
+            'Agenda por profissional',
+            'Lembretes',
+            'Relatório financeiro',
+        ],
         images: [
-            { src: '/images/projetos/agendamento/agenda.webp', label: 'Agenda da semana' },
+            {
+                src: '/images/projetos/agendamento/agenda.webp',
+                label: 'Agenda da semana',
+            },
         ],
     },
     {
@@ -83,7 +108,10 @@ export const products: Product[] = [
             'Conciliação automática',
         ],
         images: [
-            { src: '/images/projetos/pagamentos/cobrancas.webp', label: 'Cobranças e integrações' },
+            {
+                src: '/images/projetos/pagamentos/cobrancas.webp',
+                label: 'Cobranças e integrações',
+            },
         ],
     },
     {
@@ -93,7 +121,10 @@ export const products: Product[] = [
             'Central de chamados com SLA, inventário e notificações. Cada setor vê só o que é dele.',
         highlights: ['SLA por setor', 'Inventário', 'Notificações'],
         images: [
-            { src: '/images/projetos/helpdesk/chamados.webp', label: 'Chamados' },
+            {
+                src: '/images/projetos/helpdesk/chamados.webp',
+                label: 'Chamados',
+            },
         ],
     },
     {
@@ -103,7 +134,10 @@ export const products: Product[] = [
             'Backup automático dos servidores com cópia externa e teste de restauração.',
         highlights: ['Agendado', 'Cópia externa', 'Restauração testada'],
         images: [
-            { src: '/images/projetos/backup/visao-geral.webp', label: 'Visão geral' },
+            {
+                src: '/images/projetos/backup/visao-geral.webp',
+                label: 'Visão geral',
+            },
         ],
     },
 ];
