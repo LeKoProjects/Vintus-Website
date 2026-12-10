@@ -4,7 +4,7 @@ import { vGlassLight, vReveal } from '@/directives/motion';
 const appName = 'Vintus';
 
 void createInertiaApp({
-    title: (title) => (title ? `${appName} | ${title}` : appName),
+    title: (title) => title || appName,
     withApp: (app) => {
         app.directive('reveal', vReveal);
         app.directive('glass-light', vGlassLight);

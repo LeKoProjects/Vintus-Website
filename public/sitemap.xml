@@ -2,6 +2,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://vintus.com.br/</loc>
-        <lastmod>2026-12-08</lastmod>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+        <loc>https://vintus.com.br/solucoes</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+        <loc>https://vintus.com.br/solucoes/chat</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+        <loc>https://vintus.com.br/solucoes/ponto</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+        <loc>https://vintus.com.br/solucoes/agendamento</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+        <loc>https://vintus.com.br/solucoes/pagamentos</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+        <loc>https://vintus.com.br/solucoes/helpdesk</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+        <loc>https://vintus.com.br/solucoes/backup</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+        <loc>https://vintus.com.br/portfolio</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+        <loc>https://vintus.com.br/sobre</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+        <loc>https://vintus.com.br/contato</loc>
+        <lastmod>2026-12-10</lastmod>
     </url>
 </urlset>
