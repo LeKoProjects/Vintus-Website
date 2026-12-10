@@ -67,6 +67,7 @@ class Seo
     public static function page(string $key, ?string $slug = null): array
     {
         $url = self::SITE_URL;
+        $p = self::PRODUCTS[(string) $slug] ?? self::PRODUCTS['chat'];
 
         return match ($key) {
             'home' => self::make(
@@ -82,15 +83,15 @@ class Seo
                 [self::breadcrumb(['Soluções' => '/solucoes'])],
             ),
             'produto' => self::make(
-                self::PRODUCTS[$slug]['title'].' | Vintus',
-                self::PRODUCTS[$slug]['description'],
+                $p['title'].' | Vintus',
+                $p['description'],
                 '/solucoes/'.$slug,
                 [
-                    self::breadcrumb(['Soluções' => '/solucoes', self::PRODUCTS[$slug]['name'] => '/solucoes/'.$slug]),
+                    self::breadcrumb(['Soluções' => '/solucoes', $p['name'] => '/solucoes/'.$slug]),
                     [
                         '@type' => 'SoftwareApplication',
-                        'name' => self::PRODUCTS[$slug]['name'],
-                        'description' => self::PRODUCTS[$slug]['description'],
+                        'name' => $p['name'],
+                        'description' => $p['description'],
                         'url' => $url.'/solucoes/'.$slug,
                         'applicationCategory' => 'BusinessApplication',
                         'operatingSystem' => 'Web',
@@ -116,6 +117,7 @@ class Seo
                 '/contato',
                 [self::breadcrumb(['Contato' => '/contato']), ['@type' => 'ContactPage', 'url' => $url.'/contato', 'about' => ['@id' => $url.'/#business']]],
             ),
+            default => throw new \InvalidArgumentException("Página SEO desconhecida: {$key}"),
         };
     }
 
